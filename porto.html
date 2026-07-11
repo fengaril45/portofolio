@@ -1,0 +1,289 @@
+Berikut adalah website portofolio lengkap dengan tema putih dan biru menggunakan HTML, CSS, dan Tailwind CSS:
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Nama Anda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        primaryDark: '#1D4ED8',
+                        secondary: '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-primary">Portfolio</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary font-medium transition duration-300">Beranda</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary font-medium transition duration-300">Tentang</a>
+                    <a href="#projects" class="text-gray-700 hover:text-primary font-medium transition duration-300">Proyek</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary font-medium transition duration-300">Kontak</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">Beranda</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">Tentang</a>
+                <a href="#projects" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">Proyek</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/5 to-secondary px-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-7xl font-bold bg-gradient-to-r from-primary to-primaryDark bg-clip-text text-transparent mb-6">
+                    Halo, Saya <span class="text-primary">Nama Anda</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+                    Saya adalah <span class="font-semibold text-primary">Web Developer</span> yang passionate dalam menciptakan 
+                    pengalaman digital yang luar biasa.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#projects" class="bg-primary hover:bg-primaryDark text-white px-8 py-4 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                        Lihat Proyek Saya
+                    </a>
+                    <a href="#contact" class="border-2 border-primary hover:bg-primary text-primary hover:text-white px-8 py-4 rounded-xl font-semibold text-lg hover:shadow-lg transition-all duration-300">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary to-primaryDark bg-clip-text text-transparent mb-4">
+                    Tentang Saya
+                </h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="relative mb-8">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=center" 
+                             alt="Profile" class="w-80 h-80 rounded-3xl shadow-2xl object-cover mx-auto md:mx-0">
+                        <div class="absolute -bottom-4 -right-4 w-20 h-20 bg-primary rounded-2xl shadow-lg flex items-center justify-center text-white text-2xl">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-bold text-gray-800 mb-4">Web Developer Berpengalaman</h3>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Saya adalah developer full-stack dengan pengalaman 3+ tahun dalam membangun aplikasi web 
+                        modern yang responsif dan user-friendly. Passion saya adalah mengubah ide menjadi 
+                        realitas digital yang impactful.
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-award text-primary text-2xl mr-3"></i>
+                                <h4 class="font-semibold text-xl">5+</h4>
+                            </div>
+                            <p class="text-gray-600">Proyek Selesai</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-clock text-primary text-2xl mr-3"></i>
+                                <h4 class="font-semibold text-xl">24/7</h4>
+                            </div>
+                            <p class="text-gray-600">Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary to-primaryDark bg-clip-text text-transparent mb-4">
+                    Proyek Terbaik
+                </h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 overflow-hidden border border-gray-100 hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-primary to-primaryDark relative overflow-hidden">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-all duration-500"></div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold text-gray-800 group-hover:bg-white/100">
+                            Live Demo
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-primary transition-colors">E-Commerce Platform</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Platform e-commerce modern dengan fitur lengkap termasuk payment gateway dan admin dashboard.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full font-medium">React</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-sm rounded-full font-medium">Node.js</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-sm rounded-full font-medium">MongoDB</span>
+                        </div>
+                        <a href="#" class="text-primary font-semibold hover:underline flex items-center">
+                            Lihat Detail <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 overflow-hidden border border-gray-100 hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-emerald-500 to-teal-600 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-all duration-500"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-primary transition-colors">Task Management App</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Aplikasi manajemen tugas kolaboratif dengan real-time updates dan drag & drop interface.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full font-medium">Vue.js</span>
+                            <span class="px-3 py-1 bg-orange-100 text-orange-700 text-sm rounded-full font-medium">Firebase</span>
+                        </div>
+                        <a href="#" class="text-primary font-semibold hover:underline flex items-center">
+                            Lihat Detail <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 overflow-hidden border border-gray-100 hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-purple-500 to-pink-600 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-all duration-500"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-primary transition-colors">Portfolio Website</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Website portofolio responsif dengan animasi modern dan performa optimal menggunakan Tailwind CSS.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full font-medium">HTML/CSS</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-sm rounded-full font-medium">Tailwind</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-700 text-sm rounded-full font-medium">JavaScript</span>
+                        </div>
+                        <a href="#" class="text-primary font-semibold hover:underline flex items-center">
+                            Lihat Detail <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gradient-to-b from-secondary to-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary to-primaryDark bg-clip-text text-transparent mb-4">
+                    Mari Berkolaborasi
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Punya proyek menarik? Mari kita wujudkan bersama!
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="bg-white p-8 rounded-3xl shadow-2xl border border-gray-100">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Hubungi Saya</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4 p-4 bg-gray-50 rounded-2xl">
+                                <div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center text-white">
+                                    <i class="fas fa-envelope text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Email</p>
+                                    <p class="text-gray-600">nama@email.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4 p-4 bg-gray-50 rounded-2xl">
+                                <div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center text-white">
+                                    <i class="fab fa-whatsapp text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">WhatsApp</p>
+                                    <p class="text-gray-600">+62 812-3456-7890</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4 p-4 bg-gray-50 rounded-2xl">
+                                <div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center text-white">
+                                    <i class="fab fa-linkedin text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">LinkedIn</p>
+                                    <p class="text-gray-600">linkedin.com/in/nama-anda</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <form class="bg-white p-8 rounded-3xl shadow-2xl border border-gray-100 space-y-6">
+                        <div>
+                            <input type="text" placeholder="Nama Lengkap" class="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 text-lg">
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Email" class="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 text-lg">
+                        </div>
+                        <div>
+                            <textarea placeholder="Pesan Anda..." rows="5" class="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 text-lg resize-vertical"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-primaryDark text-white py-5 px-8 rounded-2xl font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Portfolio</h3>
+                    <p class="text-gray-400 mb-6">Menciptakan pengalaman digital yang luar biasa untuk masa depan yang lebih baik.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-2xl flex items-center justify-center text-white hover:text-primary transition-all duration-300">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-2xl flex items-center justify-center text-white hover:text-primary transition-all duration-300">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-white/20 hover:bg-white/30 rounded-2xl flex items-center justify-center text-white hover:text-primary transition-all duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">Tentang
